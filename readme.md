@@ -10,8 +10,8 @@ A modern, responsive and interactive **Digital Resume** built using **HTML, CSS 
 - Download resume button
 - Professional resume-style layout
 - Project showcase with Live Demo and GitHub links
-- Clean and minimal UI
 - Social media integration
+- Clean and minimal UI
 
 ## 🛠️ Built With
 
@@ -41,7 +41,8 @@ DigitalResume/
 1. Download or clone the project.
 2. Open the project folder.
 3. Double-click `index.html` or open it in your preferred web browser.
-No additional setup or installation is required.
+
+**** **Note:** No additional setup or installation is required.***
 
 ---
- ***Developed a responsive digital resume website using HTML, CSS, and JavaScript with dark mode and resume download functionality.***
+ ***Developed a responsive digital resume website using HTML,CSS and JavaScript with dark mode and resume download functionality.***
